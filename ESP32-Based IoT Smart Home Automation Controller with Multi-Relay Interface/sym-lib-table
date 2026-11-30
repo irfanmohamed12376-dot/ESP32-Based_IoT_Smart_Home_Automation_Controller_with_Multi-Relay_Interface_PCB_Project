@@ -1,0 +1,9 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ESP32-WROOM-32_8MB_") (type "KiCad") (uri "D:/pcb components/ESP32-WROOM-32_8MB_/ESP32-WROOM-32_8MB_.kicad_sym") (options "") (descr ""))
+	(lib (name "SKQGAFE010") (type "KiCad") (uri "D:/pcb components/SKQGAFE010/SKQGAFE010.kicad_sym") (options "") (descr ""))
+	(lib (name "LTST-C193KSKT-5A") (type "KiCad") (uri "D:/pcb components/LTST-C193KSKT-5A/LTST-C193KSKT-5A.kicad_sym") (options "") (descr ""))
+	(lib (name "TYPE-C-31-M-12") (type "KiCad") (uri "D:/pcb components/TYPE-C-31-M-12/TYPE-C-31-M-12.kicad_sym") (options "") (descr ""))
+	(lib (name "597-6001-607F") (type "KiCad") (uri "D:/pcb components/597-6001-607F/597-6001-607F.kicad_sym") (options "") (descr ""))
+	(lib (name "SRD-05VDC-SL-C") (type "KiCad") (uri "D:/pcb components/SRD-05VDC-SL-C/SRD-05VDC-SL-C.kicad_sym") (options "") (descr ""))
+)
